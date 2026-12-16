@@ -1,0 +1,36 @@
+{
+  "generated_at_utc": "2026-12-16T05:50:43.803182+00:00",
+  "total_rows_cleaned": 149116,
+  "total_baskets": 97417,
+  "date_min": "2023-01-01",
+  "date_max": "2023-06-30",
+  "stores": [
+    "Astoria",
+    "Hell's Kitchen",
+    "Lower Manhattan"
+  ],
+  "categories": [
+    "Bakery",
+    "Branded",
+    "Coffee",
+    "Coffee beans",
+    "Drinking Chocolate",
+    "Flavours",
+    "Loose Tea",
+    "Packaged Chocolate",
+    "Tea"
+  ],
+  "default_cogs_map": {
+    "Bakery": 0.5,
+    "Branded": 0.6,
+    "Coffee": 0.35,
+    "Coffee beans": 0.6,
+    "Drinking Chocolate": 0.4,
+    "Flavours": 0.45,
+    "Loose Tea": 0.6,
+    "Packaged Chocolate": 0.55,
+    "Tea": 0.35
+  },
+  "bundling_rules_count": 42,
+  "simulator_rules_count": 396
+}
